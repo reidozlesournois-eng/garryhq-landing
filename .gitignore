@@ -1,0 +1,21 @@
+# Logs
+*.log
+
+# Node modules (if any)
+node_modules/
+
+# Environment variables
+.env
+*.env.local
+
+# Docker build artifacts
+.dockerignore
+Dockerfile.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
